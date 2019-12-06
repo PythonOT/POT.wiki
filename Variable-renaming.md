@@ -21,14 +21,12 @@ X1 -> X_source (color transfer)
 
 ------------------variable names------------------
 
-numItermax -> maxiter
+* numItermax -> maxiter (scikit-learn compatible)
 
-numInnerItermax -> maxiter_inner
+* numInnerItermax -> maxiter_inner
 
-stopThr -> stop_threshold
+* stopThr -> stop_threshold
 
-(reg -> blur ?)
+* (reg -> blur ?)
 
-log (variable not bool) -> log_{namefunction}
-
-numIterMax -> maxiter (scikit-learn compatible)
+* log (variable not bool) -> log_{namefunction}
