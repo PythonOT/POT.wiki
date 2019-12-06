@@ -1,0 +1,1 @@
+numIterMax -> maxiter (scikit-learn compatible)
