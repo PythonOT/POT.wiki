@@ -29,4 +29,6 @@ X1 -> X_source (color transfer)
 
 * (reg -> blur ?)
 
-* log (variable not bool) -> log_{namefunction}
+* log (variable not bool) -> return_log (function param) 
+
+Remi: log seems clear to ma as a variable name, what do scikit-leran do ?
